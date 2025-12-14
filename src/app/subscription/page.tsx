@@ -131,7 +131,7 @@ export default function SubscriptionPage() {
       <div className="absolute content-stretch flex flex-col gap-[12px] items-end left-1/2 top-[100px] translate-x-[-50%] w-[400px]">
         <div className="content-stretch flex items-center justify-center pb-[8px] pt-0 px-0 relative shrink-0 w-full">
           <p className="basis-0 font-['Pretendard:Medium',sans-serif] grow leading-[1.2] min-h-px min-w-px not-italic relative shrink-0 text-[#666] text-[12px] text-center tracking-[-0.12px]">
-            2025년 9월 27일
+            2025년 12월 27일
           </p>
         </div>
         <div className="content-stretch flex items-center justify-end relative shrink-0 w-full">

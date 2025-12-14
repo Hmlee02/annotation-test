@@ -41,7 +41,7 @@ export default function Home() {
         <img alt="메인 그래픽 이미지" className="absolute inset-0 max-w-none object-50%-50% object-cover pointer-events-none size-full" src={imgComfyUi000491} />
       </div>
       <p className="absolute font-['Gmarket_Sans_TTF:Medium',sans-serif] leading-[1.4] left-1/2 not-italic text-[#00c7a9] text-[28px] text-center text-nowrap top-[267px] translate-x-[-50%]" data-node-id="2123:1076">
-        어떤 일부터 해볼까요?
+        어떤 일부터 해볼까요??
       </p>
       <p className="absolute font-['Gmarket_Sans_TTF:Bold',sans-serif] leading-[1.5] left-1/2 not-italic text-[#666] text-[38px] text-center text-nowrap top-[197px] tracking-[-0.76px] translate-x-[-50%] uppercase" data-node-id="2123:1077">
         Agent
